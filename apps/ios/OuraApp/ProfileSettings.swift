@@ -109,7 +109,7 @@ struct ProfileSettingsView: View {
         NavigationStack {
             Form {
                 Section {
-                    Picker("Biological sex", selection: $profile.sex) {
+                    Picker("Sex", selection: $profile.sex) {
                         Text("Female").tag("F")
                         Text("Male").tag("M")
                         Text("Other").tag("O")
